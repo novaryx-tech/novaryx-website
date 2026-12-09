@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d1c">
+  <meta name="description" content="NOVARYX is an emerging technology company exploring useful software and artificial intelligence for a connected world.">
+  <title>NOVARYX — Technology for what's next</title>
+  <style>
+    :root { --bg:#080d1c; --panel:#101a30; --text:#f4f7ff; --muted:#a8b4ca; --cyan:#72e3ff; --violet:#9c8cff; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; color:var(--text); background:radial-gradient(ellipse at 80% 5%,rgba(99,102,241,.22),transparent 34%),radial-gradient(ellipse at 5% 35%,rgba(34,211,238,.12),transparent 32%),var(--bg); line-height:1.6; }
+    a { color:inherit; text-decoration:none; }
+    .wrap { width:min(1100px,90%); margin:auto; }
+    header { display:flex; justify-content:space-between; align-items:center; padding:24px 0; }
+    .brand { font-weight:850; letter-spacing:.16em; font-size:1.15rem; }
+    .brand span { color:var(--cyan); }
+    nav { display:flex; gap:25px; color:var(--muted); font-size:.92rem; }
+    nav a:hover { color:white; }
+    .hero { min-height:70vh; display:grid; align-content:center; padding:70px 0 90px; }
+    .tag { display:inline-flex; align-items:center; gap:9px; color:var(--cyan); border:1px solid rgba(114,227,255,.25); background:rgba(114,227,255,.07); border-radius:999px; padding:7px 13px; font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; width:max-content; }
+    .dot { width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan); }
+    h1 { font-size:clamp(3rem,8vw,6.6rem); line-height:.99; letter-spacing:-.065em; max-width:850px; margin:26px 0 22px; }
+    h1 em { font-style:normal; background:linear-gradient(90deg,var(--cyan),#b9a8ff); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .lead { color:var(--muted); font-size:clamp(1.05rem,2vw,1.25rem); max-width:650px; }
+    .actions { display:flex; gap:13px; flex-wrap:wrap; margin-top:30px; }
+    .btn { display:inline-block; border-radius:10px; padding:12px 19px; font-weight:700; font-size:.94rem; }
+    .primary { background:linear-gradient(100deg,var(--cyan),#a9a0ff); color:#07101e; }
+    .secondary { border:1px solid #34415d; color:var(--text); }
+    section { padding:55px 0; }
+    .eyebrow { color:var(--cyan); font-size:.78rem; font-weight:750; letter-spacing:.16em; text-transform:uppercase; }
+    h2 { font-size:clamp(2rem,4vw,3.2rem); letter-spacing:-.04em; line-height:1.1; margin:12px 0 16px; }
+    .section-copy { color:var(--muted); max-width:650px; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:30px; }
+    .card { background:linear-gradient(145deg,rgba(20,32,57,.92),rgba(12,20,37,.88)); border:1px solid #26334e; border-radius:17px; padding:24px; }
+    .icon { width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:rgba(114,227,255,.1);color:var(--cyan);font-size:1.25rem;margin-bottom:17px; }
+    .card h3 { margin:0 0 8px; font-size:1.12rem; }
+    .card p { color:var(--muted); margin:0; font-size:.94rem; }
+    .statement { border:1px solid #2a3855; border-radius:22px; padding:34px; background:linear-gradient(120deg,rgba(114,227,255,.08),rgba(156,140,255,.09)); }
+    footer { border-top:1px solid #1e2a42; padding:25px 0 35px; color:var(--muted); font-size:.86rem; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+    @media(max-width:720px) { nav { gap:13px; font-size:.82rem; } .grid { grid-template-columns:1fr; } .hero { min-height:65vh; padding:55px 0 65px; } .statement { padding:25px; } }
+    @media(max-width:420px) { nav a:nth-child(2) { display:none; } .brand { font-size:1rem; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#top" aria-label="NOVARYX home">NOVA<span>RYX</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#vision">Vision</a>
+        <a href="#focus">Our focus</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <div class="hero">
+        <div class="tag"><span class="dot"></span> An emerging technology company</div>
+        <h1>Technology for <em>what's next.</em></h1>
+        <p class="lead">NOVARYX is an ambitious technology company exploring useful software and artificial intelligence to make everyday work simpler, smarter and more connected.</p>
+        <div class="actions">
+          <a class="btn primary" href="#vision">Discover our vision</a>
+          <a class="btn secondary" href="#focus">What we're exploring</a>
+        </div>
+      </div>
+
+      <section id="vision">
+        <div class="eyebrow">Our vision</div>
+        <h2>Build boldly. Solve real problems.</h2>
+        <p class="section-copy">We believe powerful technology should be useful, accessible and built around real human needs. We're starting with a focused first product and a long-term ambition to create tools that can serve people and businesses around the world.</p>
+      </section>
+
+      <section id="focus">
+        <div class="eyebrow">Areas we're exploring</div>
+        <h2>A foundation for the future.</h2>
+        <div class="grid">
+          <article class="card">
+            <div class="icon">✦</div>
+            <h3>Artificial intelligence</h3>
+            <p>Practical AI experiences that help people think, create and get work done.</p>
+          </article>
+          <article class="card">
+            <div class="icon">⌘</div>
+            <h3>Software &amp; tools</h3>
+            <p>Simple, reliable digital products that solve clear everyday problems.</p>
+          </article>
+          <article class="card">
+            <div class="icon">◎</div>
+            <h3>Connected experiences</h3>
+            <p>Technology that helps people and businesses work better together.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="statement">
+          <div class="eyebrow">The beginning</div>
+          <h2>We're just getting started.</h2>
+          <p class="section-copy">NOVARYX is at the beginning of its journey. Follow along as we research, build and test our first technology product.</p>
+          <div class="actions"><a class="btn primary" href="mailto:hello@novaryx.com?subject=Hello%20NOVARYX">Contact NOVARYX</a></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>© <span id="year"></span> NOVARYX. All rights reserved.</div>
+      <div>Building what's next, one useful idea at a time.</div>
+    </footer>
+  </div>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
